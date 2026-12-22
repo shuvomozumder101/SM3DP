@@ -1022,8 +1022,7 @@ button {
                 </div>
               </div>
             </div>
-
-            <!-- Biography -->
+            
             <div class="pt-7">
               <div class="flex items-center gap-3 mb-4">
                 <div class="w-8 h-8 rounded-lg bg-indigo-500/10 border border-indigo-400/20 flex items-center justify-center">
@@ -1172,7 +1171,7 @@ button {
             </p>
 
             <p class="text-xs text-slate-400 mt-2">
-              Results-driven developer focused on scalable enterprise web systems.
+              Results-driven Engineer focused on scalable enterprise web systems.
             </p>
           </div>
 
@@ -2945,7 +2944,7 @@ render: () => `
 
 
               <!-- =================================
-                   SOFTWARE DEVELOPER
+                   SOFTWARE Engineer
                    ================================= -->
 
               <div class="relative">
@@ -3027,7 +3026,7 @@ render: () => `
                     uppercase
                     tracking-wide
                   ">
-                    Software Developer (.NET)
+                    Software Engineer (.NET)
                   </h3>
 
 
@@ -3090,7 +3089,7 @@ render: () => `
 
 
               <!-- =================================
-                   JR SOFTWARE DEVELOPER
+                   JR SOFTWARE Engineer
                    ================================= -->
 
               <div class="relative">
@@ -3172,7 +3171,7 @@ render: () => `
                     uppercase
                     tracking-wide
                   ">
-                    Jr. Software Developer (.NET)
+                    Jr. Software Engineer (.NET)
                   </h3>
 
 
@@ -3233,7 +3232,7 @@ render: () => `
 
 
               <!-- =================================
-                   INTERN SOFTWARE DEVELOPER
+                   INTERN SOFTWARE Engineer
                    ================================= -->
 
               <div class="relative">
@@ -3314,7 +3313,7 @@ render: () => `
                     uppercase
                     tracking-wide
                   ">
-                    Intern Software Developer (.NET)
+                    Intern Software Engineer (.NET)
                   </h3>
 
 
@@ -3920,14 +3919,50 @@ render: () => `
 
       <div class="space-y-4">
         <h3 class="text-xs font-bold text-purple-400 uppercase tracking-wider">
-          3 Featured Applications
+          4 Featured Applications
         </h3>
+        <!-- MyRestaurant  -->
+        <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 text-[10px] font-bold">
+                1. QR Table Ordering System
+              </span>
+              <span class="text-[10px] font-mono text-slate-300">
+                WEB APP
+              </span>
+            </div>
+            <h4 class="text-base font-bold text-white">
+              MyRestaurant
+            </h4>
+
+            <p class="text-xs text-slate-200 font-medium mt-1">
+              A restaurant admin workspace built to manage food categories, menu items, pricing (BDT), availability status, and item customization options with image upload and fallback support.
+            </p>
+
+            <div class="flex flex-wrap gap-1.5 mt-3">
+              <span class="tech-chip">C#</span>
+              <span class="tech-chip">ASP.NET Core Web API</span>
+              <span class="tech-chip">PostgreSQL</span>
+              <span class="tech-chip">JWT Auth</span>
+              <span class="tech-chip">Next.js</span>
+              <span class="tech-chip">React</span>
+              <span class="tech-chip">TypeScript</span>
+              <span class="tech-chip">Tailwind CSS</span>
+            </div>
+          </div>
+          <button onclick="openProjectModal('myRestaurant')" class="mt-4 text-[10px] text-cyan-300 font-bold uppercase tracking-wider flex items-center gap-2 hover:text-cyan-200 transition-colors">
+            View Details<i class="fa-solid fa-chevron-right text-[8px]"></i>
+          </button>
+          
+        </div>
+
         <!-- Job Portal -->
         <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
           <div>
             <div class="flex justify-between items-center mb-2">
               <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 text-[10px] font-bold">
-                1. Recruitment
+                2. Recruitment
               </span>
               <span class="text-[10px] font-mono text-slate-300">
                 WEB APP
@@ -3963,7 +3998,7 @@ render: () => `
           <div>
             <div class="flex justify-between items-center mb-2">
               <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-300 text-[10px] font-bold">
-                2. Networking
+                3. Networking
               </span>
               <span class="text-[10px] font-mono text-slate-300">
                 SIGNALR
@@ -3998,7 +4033,7 @@ render: () => `
           <div>
             <div class="flex justify-between items-center mb-2">
               <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-300 text-[10px] font-bold">
-                3. Reservation
+                4. Reservation
               </span>
               <span class="text-[10px] font-mono text-slate-300">
                 WEB APP
@@ -4146,7 +4181,7 @@ render: () => `
   dcci: {
     title: 'DCCI ERP System (Dhaka Chamber)',
     version: 'Enterprise ERP System',
-    tech: ['ASP.NET Core MVC', 'MSSQL Server', 'Entity Framework Core', 'RESTful APIs', 'React', 'Bootstrap', 'QuestPDF'],
+    tech: ['ASP.NET Core MVC', 'PostgreSQL', 'Entity Framework Core', 'RESTful APIs', 'React', 'Bootstrap', 'QuestPDF'],
     description: `
       <p class="text-xs sm:text-sm text-slate-100 font-medium leading-relaxed mb-4 text-justify">
         A comprehensive Enterprise Resource Planning (ERP) solution
@@ -4280,6 +4315,30 @@ render: () => `
         • Built job posting, searching and application workflows.<br>
         • Created RESTful APIs and responsive UI components.<br>
         • Optimized SQL Server queries and database performance.
+      </div>
+    `
+  },
+
+  myRestaurant: {
+    title: 'MyRestaurant - QR Table Ordering System',
+    version: 'Personal / Portfolio Projects',
+    tech: ['C#', 'ASP.NET Core Web API', 'PostgreSQL', 'JWT Authentication', 'Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+
+    description: `
+      <p class="text-xs sm:text-sm text-slate-100 font-medium leading-relaxed mb-4 text-justify">
+       A restaurant admin workspace built to manage food categories, menu items, pricing (BDT), availability status, and item customization options with image upload and fallback support.
+      </p>
+
+      <h4 class="text-xs font-bold text-purple-300 uppercase tracking-wider mb-2">
+        Key Engineering Responsibilities:
+      </h4>
+
+      <div class="text-xs text-slate-100 font-medium space-y-1 mb-4 text-justify">
+        • Built full CRUD workflows for food items and nested customization option groups (required/optional, single/multi-select, extra pricing).<br>
+        • Implemented image upload integration, safe URL resolution, broken-image fallbacks, and real-time availability toggling.<br>
+        • Added category filtering, live search, URL query synchronization, and responsive glassmorphism card layouts.<br>
+        • Implemented dynamic option groups (such as sizes, spice levels, and extra toppings) with required/optional flags, single/multi-select rules, and extra pricing.<br>
+        • Built full create, edit, delete, and stock-toggle (Available / Sold out) workflows for menu items.
       </div>
     `
   }
